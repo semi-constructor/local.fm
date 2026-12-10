@@ -9,7 +9,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "better-auth": "^1.6.0",
     "clsx": "^2.1.1",
     "database": "*",
