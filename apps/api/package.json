@@ -41,7 +41,7 @@
     "eslint-config-custom": "*",
     "jest": "^30.3.0",
     "supertest": "^7.2.2",
-    "ts-jest": "^29.4.9",
+    "ts-jest": "^29.4.15",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.3.3"
   }
